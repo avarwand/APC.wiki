@@ -1,6 +1,6 @@
 # Importing Pictures
 
-APC accepts any mix of the [20 supported formats](Supported-Formats) in one go — every single file is recognized automatically.
+APC accepts any mix of the [20 supported formats](Supported-Formats) in one go, every single file is recognized automatically.
 
 ---
 
@@ -15,7 +15,7 @@ Select pictures in Windows Explorer and drop them onto the import rectangle.
 ### 3. Drag & drop folders
 Drop **one or many folders** onto the import rectangle:
 
-- Every folder is searched **to any depth** — down to the deepest subfolder
+- Every folder is searched **to any depth**, down to the deepest subfolder
 - **Only files are listed, never folders**
 - Every supported picture inside is imported; everything else is skipped and reported
 - The folder layout is remembered, so APC can [rebuild it in the output](Output-and-Folder-Structure)
@@ -51,7 +51,7 @@ Example: to drop all PNGs from a mixed import, click `PNG (34)`, then **Remove s
 
 ## Skipped Files
 
-Files APC cannot process are skipped — never touched — and shown as **gray chips** with their format:
+Files APC cannot process are skipped, never touched, and shown as **gray chips** with their format:
 
 | Chip | Meaning |
 |---|---|
@@ -61,4 +61,4 @@ Files APC cannot process are skipped — never touched — and shown as **gray c
 
 Gray chips are not clickable and describe only the **last** import. They disappear after the next clean import, **Remove selected**, or **Clear input**.
 
-> **Tip:** A picture with a wrong or missing extension is skipped too — APC decides by the extension. Rename it correctly and import it again.
+> **Tip:** A picture with a wrong or missing extension is skipped too, APC decides by the extension. Rename it correctly and import it again.

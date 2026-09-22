@@ -1,6 +1,6 @@
 # Compression Mode
 
-Compression Mode **shrinks pictures to a maximum file size without changing their format** — ideal for email attachments, upload limits, and web images.
+Compression Mode **shrinks pictures to a maximum file size without changing their format**, ideal for email attachments, upload limits, and web images.
 
 ---
 
@@ -16,7 +16,7 @@ Examples with Output Format **JPEG**:
 | Imported | Mode |
 |---|---|
 | Only `.jpg` / `.jpeg` files | Compression |
-| `.jpg` + `.jfif` files | Compression — JFIF pictures *are* JPEGs |
+| `.jpg` + `.jfif` files | Compression, JFIF pictures *are* JPEGs |
 | `.jpg` + one `.png` | Conversion |
 
 RAW, HEIC/HEIF, AVIF, JXL, EXR, and FITS pictures can never enter Compression Mode, because they are not output formats.
@@ -52,7 +52,7 @@ For every single picture, APC then searches the **best quality that still fits**
 
 ## Results
 
-- Saved as **`name_compressed.ext`** in the output path — [folder structure](Output-and-Folder-Structure) included when enabled
+- Saved as **`name_compressed.ext`** in the output path, [folder structure](Output-and-Folder-Structure) included when enabled
 - Your **originals stay untouched**
 - Pictures **already below the target** are copied unchanged
 - Pictures that **cannot reach the target** are saved at their minimum possible size

@@ -11,7 +11,7 @@ All results are written below the **Output Path** you choose. Originals stay exa
 The checkbox **Hold the Folder Structure** sits right below the Output Format dropdown and is **on by default**.
 
 ### When it is ON
-Pictures imported **through a folder** are saved into the **same subfolder layout** under the output path — including the dropped folder itself. Every picture keeps its place and its name; only the format changes.
+Pictures imported **through a folder** are saved into the **same subfolder layout** under the output path, including the dropped folder itself. Every picture keeps its place and its name; only the format changes.
 
 Dropping `Textures` and converting to PNG:
 
@@ -27,7 +27,7 @@ Textures\                           Output\
                                                 └── tile.png
 ```
 
-Pictures imported **individually** (by click or dropped as single files) have no folder layout to rebuild — they are saved directly in the output path.
+Pictures imported **individually** (by click or dropped as single files) have no folder layout to rebuild, they are saved directly in the output path.
 
 ### When it is OFF
 All results are written **flat** into the output path, regardless of where they came from.
@@ -40,7 +40,7 @@ The setting applies to [Compression Mode](Compression-Mode) as well.
 
 ## No Overwriting (_2, _3, …)
 
-APC **never overwrites a file**. If a result's name is already taken — by an existing file or by another result of the same run — a number is appended:
+APC **never overwrites a file**. If a result's name is already taken, by an existing file or by another result of the same run, a number is appended:
 
 `a.png` → `a_2.png` → `a_3.png` …
 

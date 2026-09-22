@@ -2,9 +2,9 @@
 
 ## How a Conversion Works
 
-1. [Import](Importing-Pictures) your pictures — any mix of formats
+1. [Import](Importing-Pictures) your pictures, any mix of formats
 2. Pick the **Output Format** and the **Output Path**
-3. Leave **Hold the Folder Structure** on or off — see [Output and Folder Structure](Output-and-Folder-Structure)
+3. Leave **Hold the Folder Structure** on or off, see [Output and Folder Structure](Output-and-Folder-Structure)
 4. Click **Start Conversion**
 
 APC processes **several pictures in parallel** on multi-core computers. The work runs in the background, so the window never freezes, and the progress bar shows how far it is.
@@ -15,7 +15,7 @@ APC processes **several pictures in parallel** on multi-core computers. The work
 
 ## Quality
 
-APC never asks you for quality settings — it always uses the **best quality the target format offers** (see [Supported Formats](Supported-Formats#output-formats-7)):
+APC never asks you for quality settings, it always uses the **best quality the target format offers** (see [Supported Formats](Supported-Formats#output-formats-7)):
 
 - **Lossless** wherever the format allows it: PNG, WebP, TIFF, TGA, DDS
 - **JPEG** at quality 100 without chroma subsampling
@@ -41,4 +41,4 @@ See [Game Textures](Game-Textures).
 
 A **summary** reports how many pictures were processed. If single files fail (for example a damaged picture), the others are still converted and the summary lists the errors.
 
-Your **original files are never modified, moved, or deleted** — results are always new files in the output folder, and [no existing file is ever overwritten](Output-and-Folder-Structure#no-overwriting-_2-_3-).
+Your **original files are never modified, moved, or deleted**, results are always new files in the output folder, and [no existing file is ever overwritten](Output-and-Folder-Structure#no-overwriting-_2-_3-).

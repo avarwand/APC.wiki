@@ -4,7 +4,7 @@
 
 ## You may
 - **Use** APC free of charge, for personal and commercial purposes
-- **Share** APC with anyone — redistributing, hosting, mirroring, and promoting it is welcome, as long as it is passed on **complete and unmodified**, **free of charge**, and with clear credit to **Avarwand**
+- **Share** APC with anyone, redistributing, hosting, mirroring, and promoting it is welcome, as long as it is passed on **complete and unmodified**, **free of charge**, and with clear credit to **Avarwand**
 
 ## You may not
 - Sell APC, monetize access to it, or lock it behind paywalls, donations, surveys, registration walls, or paid bundles

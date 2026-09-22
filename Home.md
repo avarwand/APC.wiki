@@ -1,10 +1,20 @@
-# Welcome to the APC Wiki
+<div align="center">
+
+# APC 2.5
 
 **Avarwand Picture Converter (APC)** is a free Windows tool for **batch converting pictures** between **20 input and 7 output formats** and for **compressing pictures to a target file size** — all through a clean dark-mode interface, without a single command line.
 
 > *No command line · No risk · Full control*
 
-<!-- Screenshot suggestion: the main window with a few imported pictures -->
+</div>
+
+---
+
+## 🎬 Demo & Tutorial:
+The **Presentation** , a **Tutorial** of the tool and
+the **`Password`** for the downloaded file can be found in the following video:
+
+[APC Tutorial](https://www.youtube.com/watch?v=fmu5XOgImuA)
 
 ---
 
@@ -12,14 +22,14 @@
 
 | | |
 |---|---|
-| **Input formats** | 20 — standard, RAW camera, HDR/scientific, game textures |
-| **Output formats** | 7 — JPEG, PNG, BMP, WebP, TIFF, TGA, DDS |
+| **Input formats** | 20 standard, RAW camera, HDR/scientific, game textures |
+| **Output formats** | 7 JPEG, PNG, BMP, WebP, TIFF, TGA, DDS |
 | **Import** | Click, drag & drop files, or drop **whole folders** (searched to any depth) |
 | **Output** | Best possible quality, originals never touched, nothing ever overwritten |
 | **Folder structure** | Optionally rebuilt 1:1 in the output folder |
 | **Compression Mode** | Shrink pictures to a maximum file size at the best quality that fits |
 | **Platform** | Windows 10 / Windows 11, no dependencies |
-| **Price** | Freeware — also for commercial use |
+| **Price** | Freeware, also for commercial use |
 
 ---
 
@@ -37,14 +47,7 @@
 
 ---
 
-## Download & Video
-
-- **Download**: [Releases page](https://github.com/avarwand/APC/releases)
-- **Video tutorial**: [APC on YouTube](https://www.youtube.com/watch?v=fmu5XOgImuA)
-
----
-
 ## Support
 
-Suggestions, bug reports, and ideas are welcome:
+Suggestions, bug reports, and ideas are welcome:<br>
 📧 [avarwand@yahoo.com](mailto:avarwand@yahoo.com)

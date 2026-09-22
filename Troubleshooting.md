@@ -1,11 +1,11 @@
 # Troubleshooting
 
 ## Files are skipped on import
-Look at the **gray chips** above the file list — they show the skipped format, e.g. `XXX (skipped)`.
+Look at the **gray chips** above the file list, they show the skipped format, e.g. `XXX (skipped)`.
 
 - The format is not supported → see [Supported Formats](Supported-Formats)
 - The extension is wrong or missing (`NO EXT (skipped)`) → rename the file with its correct extension
-- Unsupported files inside dropped folders are skipped too — that is normal
+- Unsupported files inside dropped folders are skipped too, that is normal
 
 ---
 
@@ -24,7 +24,7 @@ APC is freeware from an independent developer and is not code-signed, so Windows
 ---
 
 ## A RAW file cannot be converted
-Very new camera models may not be supported yet by the RAW decoding library included in APC. Convert the file with your camera maker's software to DNG or TIFF, then use APC — and let us know the camera model by email.
+Very new camera models may not be supported yet by the RAW decoding library included in APC. Convert the file with your camera maker's software to DNG or TIFF, then use APC, and let us know the camera model by email.
 
 ---
 
@@ -32,7 +32,7 @@ Very new camera models may not be supported yet by the RAW decoding library incl
 The other pictures are still processed; the summary lists the failed ones. Common causes:
 
 - The file is damaged or incomplete (e.g. an interrupted download)
-- The extension does not match the real content — open the file in another viewer to check
+- The extension does not match the real content, open the file in another viewer to check
 
 ---
 
@@ -56,4 +56,4 @@ Send an email to 📧 [avarwand@yahoo.com](mailto:avarwand@yahoo.com) with:
 1. Your APC version (shown in the **Info** window)
 2. Your Windows version
 3. What you did, step by step, and what happened
-4. The format of the affected files — a sample file helps a lot
+4. The format of the affected files, a sample file helps a lot

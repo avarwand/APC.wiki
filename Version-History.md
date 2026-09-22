@@ -1,13 +1,13 @@
 # Version History
 
 ## v2.6
-- **Hold the Folder Structure** checkbox (on by default): pictures imported through folders are saved in the same subfolder layout in the output path — every picture keeps its place and its name
+- **Hold the Folder Structure** checkbox (on by default): pictures imported through folders are saved in the same subfolder layout in the output path, every picture keeps its place and its name
 - Works in Compression Mode too
 - The Info window now shows the APC icon in its title bar
 
 ## v2.5
 - **TGA** and **DDS** added as input **and** output formats (20 input / 7 output formats)
-- **Import whole folders**, searched to any depth — only files are listed, never folders
+- **Import whole folders**, searched to any depth, only files are listed, never folders
 - **No overwriting**: taken output names get `_2`, `_3`, … automatically
 - Compression Mode for TGA (RLE + color reduction) and DDS (uncompressed → DXT5 → DXT1)
 - WebP lossless output is now exact: colors under fully transparent pixels are kept
@@ -29,4 +29,4 @@
 - Parallel processing on multi-core computers
 - Redesigned, scrollable Info window
 
-## Initial Release — October 2025
+## Initial Release: October 2025
