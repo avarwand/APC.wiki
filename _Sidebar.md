@@ -20,5 +20,5 @@
 - [License](License)
 
 ---
-📥 [Download](https://github.com/avarwand/APC/releases)
+📥 [Download](https://github.com/avarwand/APC/releases/tag/apc)<br>
 🎬 [Video tutorial](https://www.youtube.com/watch?v=fmu5XOgImuA)
