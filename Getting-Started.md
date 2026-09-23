@@ -9,7 +9,7 @@
 
 ## Download and Installation
 
-1. Open the [Releases page](https://github.com/avarwand/APC/releases) and download the latest version
+1. Open the [Releases page](https://github.com/avarwand/APC/releases/tag/apc) and download the latest version
 2. Choose your edition:
    - **Portable**: unzip it anywhere (desktop, USB stick) and start `APC.exe`, nothing is installed
    - **Installer**: unzip it and run the installer, then start APC from the Start menu
