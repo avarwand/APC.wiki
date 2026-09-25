@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Files are skipped on import
 Look at the **gray chips** above the file list, they show the skipped format, e.g. `XXX (skipped)`.
 

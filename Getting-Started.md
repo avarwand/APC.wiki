@@ -1,5 +1,3 @@
-# Getting Started
-
 ## System Requirements
 
 - **Windows 10 or Windows 11**

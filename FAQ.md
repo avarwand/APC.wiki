@@ -1,4 +1,4 @@
-# Frequently Asked Questions
+## Frequently Asked Questions
 
 ### Is APC really free?
 Yes. APC is **freeware**, free for personal **and** commercial use. See [License](License).

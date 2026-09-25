@@ -1,5 +1,3 @@
-# Importing Pictures
-
 APC accepts any mix of the [20 supported formats](Supported-Formats) in one go, every single file is recognized automatically.
 
 ---

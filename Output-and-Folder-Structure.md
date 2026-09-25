@@ -1,5 +1,3 @@
-# Output and Folder Structure
-
 ## The Output Path
 
 All results are written below the **Output Path** you choose. Originals stay exactly where and how they are.

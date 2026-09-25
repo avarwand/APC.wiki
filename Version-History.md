@@ -1,5 +1,3 @@
-# Version History
-
 ## v2.5
 - **Hold the Folder Structure** checkbox (on by default): pictures imported through folders are saved in the same subfolder layout in the output path, every picture keeps its place and its name
 - Works in Compression Mode too

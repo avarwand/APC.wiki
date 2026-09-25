@@ -1,5 +1,3 @@
-# Supported Formats
-
 ## Input Formats (20)
 
 | Group | Format | Extensions | Notes |

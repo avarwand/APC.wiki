@@ -1,4 +1,4 @@
-# Game Textures: DDS and TGA
+# DDS and TGA
 
 APC reads **and** writes both formats of the game and 3D world.
 

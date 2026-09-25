@@ -1,5 +1,3 @@
-# Converting Pictures
-
 ## How a Conversion Works
 
 1. [Import](Importing-Pictures) your pictures, any mix of formats

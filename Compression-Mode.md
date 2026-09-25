@@ -1,5 +1,3 @@
-# Compression Mode
-
 Compression Mode **shrinks pictures to a maximum file size without changing their format**, ideal for email attachments, upload limits, and web images.
 
 ---
