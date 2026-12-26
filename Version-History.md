@@ -1,4 +1,4 @@
-## v2.5
+## v2.5.7.14
 - **Hold the Folder Structure** checkbox (on by default): pictures imported through folders are saved in the same subfolder layout in the output path, every picture keeps its place and its name
 - Works in Compression Mode too
 - The Info window now shows the APC icon in its title bar
@@ -8,12 +8,12 @@
 - Compression Mode for TGA (RLE + color reduction) and DDS (uncompressed → DXT5 → DXT1)
 - WebP lossless output is now exact: colors under fully transparent pixels are kept
 
-## v2.4
+## v2.4.6.3
 - **Canon CR3**, **Nikon NEF**, and **JFIF** added as input formats
 - JFIF shown as its own format, compressed like JPEG
 - **Skipped files show their format** as gray counters, e.g. `XXX (skipped)`
 
-## v2.3
+## v2.1.15.9
 - **Import rectangle** with click-to-browse and **drag & drop**
 - **Mixed-format import** with automatic recognition of every file
 - JPEG, PNG, and BMP accepted as input formats

@@ -1,6 +1,6 @@
 <div align="center">
 
-# APC 2.5
+# APC 2.5.7.14
 
 **Avarwand Picture Converter (APC)** is a free Windows tool for **batch converting pictures** between **20 input and 7 output formats** and for **compressing pictures to a target file size**, all through a clean dark-mode interface, without a single command line.
 
